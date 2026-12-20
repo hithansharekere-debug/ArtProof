@@ -5,7 +5,7 @@
 
 ---
 
-## 1. Core Product Philosophy & Integrity Scopes
+## 1. Core Product Philosophy & Integrity Scope
 
 **ArtProof is NOT an AI-image detector.**
 
