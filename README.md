@@ -30,7 +30,7 @@ Its explicit purpose is to:
 
 ---
 
-## 2. Architecture & Design Principles
+## 2. Architecture & Design Principle
 
 ArtProof is crafted with a studio aesthetic inspired by the restraint of Linear and Apple interfaces: warm parchment backgrounds (`#FDFBF7`), dark ink typography (`#1C1917`), muted sage accents (`#4A6356`), and restrained copper accents (`#B86226`).
 
